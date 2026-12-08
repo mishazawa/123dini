@@ -6,7 +6,7 @@ Status: decisions settled with the developer (2026-12-08); not started. This fil
 
 The viewport shows what a modeler needs to read geometry: every point, point and primitive numbers that hide behind the mesh, a wireframe mode, and camera controls (home, frame, views along an axis) from a toolbar, a gizmo and keys.
 
-Not in scope: orthographic projection (views along an axis stay in perspective; may come later), vertex numbers, attribute visualisation beyond `N` and `Cd`, saving the view in the scene file.
+Not in scope: orthographic projection (views along an axis stay in perspective; a follow-up, #85), vertex numbers, attribute visualisation beyond `N` and `Cd`, saving the view in the scene file.
 
 ## What exists
 
@@ -34,3 +34,7 @@ Each slice is one PR into `develop`, with its tests, a CHANGELOG line, and the A
 4. **Wireframe.** (#57) `shading` in the renderer: which passes run and with what depth test; W key. DOM test: W cycles the mode.
 5. **Home and frame selection.** (#58) `homeCamera(bounds, aspect)` and `selectionBounds(geometry, selection)` in pure code; H, F, toolbar buttons.
 6. **Axis views and gizmo.** (#59) `axisView(camera, axis, bounds, aspect)`: yaw and pitch for each of the six directions (pitch clamped as tumble clamps it); the gizmo's layout and hit test from the camera (`gizmo.ts`, pure); drawing it on the overlay canvas; Space+digit keys; Space+1 returns to the remembered free camera. Node tests for every axis direction and the hit test; DOM test: a click on the gizmo's top circle gives the top view.
+
+## After the overhaul
+
+7. **Orthographic camera** (#85). A projection switch in `Camera`; whether axis views switch to it automatically is decided with the developer before building.
