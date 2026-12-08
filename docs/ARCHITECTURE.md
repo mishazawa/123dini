@@ -119,7 +119,7 @@ As in Houdini, geometry is four tables:
 
 Built: a Test Geometry node (fixtures: quad, cube, line of points, grid) wired into an Attribute Wrangle, the cook with its cache, the spreadsheet (points, vertices, primitives, detail) and the problems panel with the `printf` log; Box, Grid, Transform, Merge and Copy to Points (ADR 0006); a File Cache node (Save to Cache and Load from Cache, in memory; ADR 0008); the viewport, which orbits and shows the display node's mesh shaded with its edges.
 
-Next: polyextrude, groups, and picking faces in the viewport, to test the data structure on real modeling.
+Next: the stages of [ROADMAP.md](ROADMAP.md), in order. First among the modeling work: groups, picking faces in the viewport and polyextrude, to test the data structure on real modeling.
 
 ## Open decisions
 
